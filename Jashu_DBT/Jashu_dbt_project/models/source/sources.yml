@@ -1,0 +1,71 @@
+version: 2
+
+sources:
+  - name: jashu_dbt
+    database: jashu_dbt
+    schema: source
+    tables:
+      - name: fact_sales
+        description: "This is the fact_sales table which contains sales data."
+        columns:
+          - name: sale_id
+            description: "Unique identifier for each sale."
+          - name: product_id
+            description: "Identifier for the product sold."
+          - name: customer_id
+            description: "Identifier for the customer who made the purchase."
+          - name: sale_amount
+            description: "The amount of the sale."
+          - name: sale_date
+            description: "The date when the sale occurred."
+      - name: dim_store
+        description: "This is the dim_store table which contains store details."
+        columns:
+          - name: store_id
+            description: "Unique identifier for each store."
+          - name: store_name
+            description: "The name of the store."
+          - name: store_location
+            description: "The location of the store."
+      - name: fact_returns
+        description: "This is the fact_returns table which contains return data."
+        columns:
+          - name: return_id
+            description: "Unique identifier for each return."
+          - name: sale_id
+            description: "Identifier for the sale that was returned."
+          - name: return_amount
+            description: "The amount of the return."
+          - name: return_date
+            description: "The date when the return occurred."
+      - name: dim_product
+        description: "This is the dim_product table which contains product details."
+        columns:
+          - name: product_id
+            description: "Unique identifier for each product."
+          - name: product_name
+            description: "The name of the product."
+          - name: product_category
+            description: "The category to which the product belongs."
+      - name: dim_customer
+        description: "This is the dim_customer table which contains customer details."
+        columns:
+          - name: customer_id
+            description: "Unique identifier for each customer."
+          - name: customer_name
+            description: "The name of the customer."
+          - name: customer_email
+            description: "The email address of the customer."
+      - name: dim_date
+        description: "This is the dim_date table which contains date details."
+        columns:
+          - name: date_id
+            description: "Unique identifier for each date."
+          - name: date
+            description: "The date value."
+          - name: year
+            description: "The year component of the date."
+          - name: month
+            description: "The month component of the date."
+          - name: day
+            description: "The day component of the date."
