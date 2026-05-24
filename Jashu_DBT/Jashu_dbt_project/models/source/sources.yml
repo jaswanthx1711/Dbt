@@ -2,7 +2,7 @@ version: 2
 
 sources:
   - name: jashu_dbt
-    database: jashu_dbt
+    database: '{{ target.catalog }}'
     schema: source
     tables:
       - name: fact_sales
@@ -69,3 +69,5 @@ sources:
             description: "The month component of the date."
           - name: day
             description: "The day component of the date."
+      - name: items
+      

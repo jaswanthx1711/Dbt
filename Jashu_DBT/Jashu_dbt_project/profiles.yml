@@ -8,4 +8,13 @@ Jashu_dbt_project:
       threads: 1
       token: dapia3eae5ec28fc19a9eec928b8c007999f
       type: databricks
+
+    prod:
+      catalog: jashu_dbt_prod
+      host: dbc-03f0cc51-8572.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/b5269a8ed0644263
+      schema: default
+      threads: 1
+      token: dapia3eae5ec28fc19a9eec928b8c007999f
+      type: databricks
   target: dev
